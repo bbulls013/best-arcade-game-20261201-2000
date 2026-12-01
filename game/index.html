@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vortex Harvest — a twin-stick arcade arena game: harvest flux shards, scrap vortex drones, survive escalating waves.">
+<title>Vortex Harvest — arcade arena</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #05070f; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; cursor: crosshair; box-shadow: 0 0 42px rgba(63, 242, 216, 0.22); }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Vortex Harvest: pilot a skiff with WASD and the mouse, harvest flux shards, survive escalating waves of vortex drones"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
